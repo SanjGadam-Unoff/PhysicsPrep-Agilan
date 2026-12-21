@@ -131,3 +131,227 @@ h2 { margin: 0; font: 600 25px 'Space Grotesk'; letter-spacing: -.035em; }
   .stats-grid { grid-template-columns: 1fr 1fr; }
   .progress-stat { grid-column: span 2; }
 }
+
+
+
+/* =========================================
+   PHYSICS.PREP — BLACK & YELLOW THEME
+   ========================================= */
+
+:root {
+  color-scheme: dark;
+
+  --bg: #080808;
+  --panel: rgba(23, 23, 23, .95);
+  --panel-border: rgba(255, 210, 55, .16);
+
+  --text: #fffdf5;
+  --muted: #a6a293;
+  --soft: #ded7bd;
+
+  --blue: #ffd633;
+  --violet: #ffbd35;
+  --green: #ffd633;
+}
+
+/* Main background */
+body {
+  background:
+    radial-gradient(
+      ellipse at 15% 0%,
+      rgba(255, 214, 51, .09),
+      transparent 36rem
+    ),
+    radial-gradient(
+      ellipse at 90% 30%,
+      rgba(255, 170, 0, .07),
+      transparent 34rem
+    ),
+    #080808;
+}
+
+/* Ambient glow */
+.ambient-one {
+  background: #ffd633;
+  opacity: .07;
+}
+
+.ambient-two {
+  background: #ffae00;
+  opacity: .06;
+}
+
+/* Brand */
+.brand-mark {
+  color: #080808;
+  background: linear-gradient(145deg, #fff176, #ffc928);
+}
+
+.brand-dot {
+  color: #ffd633;
+}
+
+/* Header badge */
+.class-pill {
+  border-color: rgba(255, 214, 51, .25);
+  color: #f5dc83;
+}
+
+.live-dot {
+  background: #ffd633;
+  box-shadow: 0 0 10px rgba(255, 214, 51, .7);
+}
+
+/* Hero section */
+.eyebrow,
+.accent {
+  color: #ffd633;
+}
+
+.muted-heading {
+  color: #d0cbbd;
+}
+
+.hero-symbol {
+  filter: drop-shadow(0 0 18px rgba(255, 214, 51, .15));
+}
+
+.orbit {
+  border-color: rgba(255, 214, 51, .5);
+}
+
+.orbit-b {
+  border-color: rgba(255, 174, 0, .4);
+}
+
+.atom-core {
+  color: #ffe477;
+  text-shadow: 0 0 30px rgba(255, 214, 51, .55);
+}
+
+.orbit-dot {
+  background: #ffd633;
+  box-shadow: 0 0 16px #ffd633;
+}
+
+.dot-b {
+  background: #ffae00;
+  box-shadow: 0 0 16px #ffae00;
+}
+
+/* Statistics cards */
+.stat-card {
+  background: linear-gradient(
+    145deg,
+    rgba(31, 29, 20, .96),
+    rgba(17, 17, 17, .96)
+  );
+  border-color: rgba(255, 214, 51, .13);
+}
+
+.stat-icon.blue,
+.stat-icon.violet,
+.stat-icon.green {
+  color: #ffd633;
+  background: rgba(255, 214, 51, .11);
+}
+
+/* Progress bars */
+.mini-track span,
+.paper-track span {
+  background: linear-gradient(90deg, #ffb800, #ffe66d);
+}
+
+/* Section headings */
+.section-note {
+  color: #99917b;
+}
+
+/* Paper cards */
+.paper-card {
+  background: linear-gradient(
+    145deg,
+    rgba(28, 27, 22, .96),
+    rgba(17, 17, 17, .96)
+  );
+  border-color: rgba(255, 214, 51, .14);
+}
+
+.paper-name {
+  color: #fff5d1;
+}
+
+/* Checkboxes */
+.custom-check {
+  border-color: #77705a;
+  background: rgba(0, 0, 0, .4);
+}
+
+.check-input:checked + .custom-check,
+.check-input:indeterminate + .custom-check {
+  border-color: #ffd633;
+  background: #ffd633;
+}
+
+.check-input:checked + .custom-check::after {
+  border-color: #111;
+}
+
+.check-input:indeterminate + .custom-check::after {
+  background: #111;
+}
+
+/* Paper completion status */
+.paper-status {
+  color: #c4b98e;
+  background: rgba(255, 214, 51, .07);
+  border-color: rgba(255, 214, 51, .15);
+}
+
+.paper-status.is-done {
+  color: #ffe477;
+  background: rgba(255, 214, 51, .1);
+  border-color: rgba(255, 214, 51, .3);
+}
+
+/* Checklist text */
+.sub-check-text {
+  color: #d1c9b1;
+}
+
+.sub-check-label:has(.check-input:checked) .sub-check-text {
+  color: #89816c;
+}
+
+/* Dividers */
+.card-divider,
+.footer {
+  border-color: rgba(255, 214, 51, .12);
+}
+
+/* Empty state */
+.empty-icon {
+  color: #ffd633;
+}
+
+/* Footer */
+.footer {
+  color: #817a66;
+}
+
+.footer-dot {
+  color: #ffd633;
+}
+
+/* Smooth hover effects */
+.paper-card {
+  transition: border-color .25s ease,
+              transform .25s ease,
+              box-shadow .25s ease;
+}
+
+.paper-card:hover {
+  border-color: rgba(255, 214, 51, .35);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 35px rgba(255, 190, 0, .06);
+}
