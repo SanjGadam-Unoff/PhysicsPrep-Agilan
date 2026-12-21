@@ -21,20 +21,32 @@ const defaultSections = [
 
 const papers = [
   {
-    id: "sp-2026-55-1-1",
-    name: "CBSE SP 2026 55-1-1",
+    id: "sp1",
+    name: "PW-1",
     sections: [...defaultSections],
     completed: [false, false, false, false, false]
   },
   {
-    id: "sp-2026-55-1-2",
-    name: "CBSE SP 2026 55-1-2",
+    id: "sp2",
+    name: "PW-2",
     sections: [...defaultSections],
     completed: [false, false, false, false, false]
   },
   {
-    id: "sp-2025-55-1-1",
-    name: "CBSE SP 2025 55-1-1",
+    id: "sp3",
+    name: "PW-3",
+    sections: [...defaultSections],
+    completed: [false, false, false, false, false]
+  },
+  {
+    id: "sp4",
+    name: "PW-4",
+    sections: [...defaultSections],
+    completed: [false, false, false, false, false]
+  },
+  {
+    id: "sp5",
+    name: "PW-5",
     sections: [...defaultSections],
     completed: [false, false, false, false, false]
   }
