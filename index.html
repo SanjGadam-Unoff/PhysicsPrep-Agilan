@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="Agilan's CBSE Class 12 Physics practice progress tracker.">
+  <title>PHYSICS.PREP | Agilan's Progress</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <main class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Physics Prep home">
+        <span class="brand-mark">✳</span>
+        <span>PHYSICS<span class="brand-dot">.</span>PREP</span>
+      </a>
+      <span class="class-pill"><span class="live-dot"></span> CBSE · CLASS XII</span>
+    </header>
+
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">YOUR PRACTICE SPACE</p>
+        <h1>Hi Agilan<span class="accent">,</span><br><span class="muted-heading">check out your progress.</span></h1>
+        <p class="hero-subtitle">A little practice every day. A lot of progress over time.</p>
+      </div>
+      <div class="hero-symbol" aria-hidden="true">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="atom-core">φ</div>
+        <span class="orbit-dot dot-a"></span><span class="orbit-dot dot-b"></span>
+      </div>
+    </section>
+
+    <section class="stats-grid" aria-label="Progress summary">
+      <article class="stat-card">
+        <div class="stat-icon blue">▤</div>
+        <p class="stat-label">PAPERS ADDED</p>
+        <p class="stat-value" id="paper-count">0</p>
+      </article>
+      <article class="stat-card">
+        <div class="stat-icon violet">✓</div>
+        <p class="stat-label">SECTIONS COMPLETED</p>
+        <p class="stat-value" id="completed-count">0<span class="stat-unit"> / 0</span></p>
+      </article>
+      <article class="stat-card progress-stat">
+        <div class="stat-icon green">↗</div>
+        <p class="stat-label">OVERALL PROGRESS</p>
+        <p class="stat-value" id="overall-percent">0%</p>
+        <div class="mini-track"><span id="overall-bar"></span></div>
+      </article>
+    </section>
+
+    <section class="papers-section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">THE WORK ADDS UP</p>
+          <h2>Your sample papers</h2>
+        </div>
+        <span class="section-note" id="paper-summary">Your progress, at a glance</span>
+      </div>
+      <div class="paper-list" id="paper-list" aria-live="polite"></div>
+      <div class="empty-state" id="empty-state" hidden>
+        <div class="empty-icon">✧</div>
+        <h3>Your practice list is getting ready.</h3>
+        <p>Sample papers will appear here once they are added to the project.</p>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>Built for steady progress.</span>
+      <span>CBSE PHYSICS <span class="footer-dot">•</span> CLASS XII</span>
+    </footer>
+  </main>
+  <script src="papers.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
