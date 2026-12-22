@@ -24,7 +24,7 @@ const papers = [
     id: "sp1",
     name: "PW-1",
     sections: [...defaultSections],
-    completed: [false, true, true, true, false]
+    completed: [false, true, true, true, true]
   },
   {
     id: "sp2",
@@ -46,9 +46,9 @@ const papers = [
   },
   {
     id: "sp5",
-    name: "PW-5",
+    name: "CBSE Sample Paper",
     sections: [...defaultSections],
-    completed: [false, false, false, false, false]
+    completed: [true, true, true, true, true]
   },
   {
     id: "sp6",
