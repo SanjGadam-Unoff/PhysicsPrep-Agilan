@@ -36,7 +36,7 @@ const papers = [
     id: "sp3",
     name: "PW-3",
     sections: [...defaultSections],
-    completed: [false, true, true, true, false]
+    completed: [true, true, true, true, true]
   },
   {
     id: "sp4",
