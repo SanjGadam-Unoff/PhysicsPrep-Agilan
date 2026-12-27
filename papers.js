@@ -54,19 +54,19 @@ const papers = [
     id: "sp6",
     name: "CBSE 2026 55-1-1",
     sections: [...defaultSections],
-    completed: [false, true, true, false, false]
+    completed: [true, true, true, true, false]
   },
   {
     id: "sp7",
     name: "CBSE 2026 55-1-2",
     sections: [...defaultSections],
-    completed: [false, false, false, false, false]
+    completed: [true, false, false, true, false]
   },
   {
     id: "sp8",
     name: "CBSE 2026 55-1-3",
     sections: [...defaultSections],
-    completed: [false, false, false, false, false]
+    completed: [true, false, false, true, false]
   }
 ];
 
