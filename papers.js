@@ -60,7 +60,7 @@ const papers = [
     id: "sp7",
     name: "CBSE 2026 55-3-2",
     sections: [...defaultSections],
-    completed: [true, true, false, true, false]
+    completed: [true, true, true, true, false]
   },
   {
     id: "sp8",
