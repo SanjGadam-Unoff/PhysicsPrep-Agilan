@@ -54,7 +54,7 @@ const papers = [
     id: "sp6",
     name: "CBSE 2026 55-3-1",
     sections: [...defaultSections],
-    completed: [true, true, true, true, false]
+    completed: [true, true, true, true, true]
   },
   {
     id: "sp7",
@@ -69,10 +69,22 @@ const papers = [
     completed: [true, true, true, true, true]
   },
   {
-    id: "sp8",
+    id: "sp9",
     name: "CBSE 2026 55-4-1",
     sections: [...defaultSections],
-    completed: [true, false, false, false, false]
+    completed: [true, false, false, true, false]
+  },
+  {
+    id: "sp10",
+    name: "CBSE 2026 55-4-2",
+    sections: [...defaultSections],
+    completed: [false, false, false, true, false]
+  },
+  {
+    id: "sp11",
+    name: "CBSE 2026 55-4-3",
+    sections: [...defaultSections],
+    completed: [false, false, false, true, false]
   }
 ];
 
